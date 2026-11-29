@@ -53,7 +53,7 @@ The values most worth changing sit at the top of `neural-network.js`, in the **S
 
 ## How it was made
 
-Directed by [Sven Enters](https://sven.ente.rs). Written by two AI models, Claude Fable 5.2 and Claude Opus 5.5, in Claude Code. The human gave the brief, the taste and the refusals, and asked for code that is readable, reviewed and tested.
+Directed by [Sven Enters](https://sven.ente.rs). Written by two AI models, Claude Fable 5.2 and Claude Opus 5.5, in Claude Code at high effort with ultracode, a mode where several agents work in parallel and check one another. The human gave the brief, the taste and the refusals, and asked for code that is readable, reviewed and tested.
 
 ## Licence
 
