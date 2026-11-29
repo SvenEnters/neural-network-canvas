@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Neural network smoke test</title>
+    <!-- In the head on purpose: the test must be listening before the iframe
+         below starts loading. No inline script or style, so the page also
+         runs under a strict Content Security Policy: the script styles it. -->
+    <script src="smoke.js"></script>
+</head>
+
+<body>
+    <h1>Neural network smoke test</h1>
+    <p id="summary">Running, under a minute&hellip;</p>
+    <ul id="checks"></ul>
+    <pre id="log"></pre>
+    <!-- The real page, same origin, in a laptop-sized viewport. -->
+    <iframe id="page" src="../index.html" width="1280" height="760" title="Neural network under test"></iframe>
+</body>
+
+</html>

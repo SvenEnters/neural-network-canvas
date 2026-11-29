@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An interactive, scientifically inspired neural network that grows from your pointer, in one dependency-free JavaScript file.">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#161616">
+    <title>Neural network</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            background: #161616;
+        }
+
+        /* The whole window. The script sizes its bitmap to match. */
+        #network {
+            position: fixed;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            touch-action: none;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        noscript {
+            position: fixed;
+            inset: auto 0 1rem;
+            color: #888;
+            font: 14px/1.4 system-ui, sans-serif;
+            text-align: center;
+        }
+    </style>
+    <script src="neural-network.js" defer></script>
+</head>
+
+<body>
+    <canvas id="network" aria-hidden="true"></canvas>
+    <noscript>This page draws a neural network with JavaScript, which is turned off.</noscript>
+</body>
+
+</html>
